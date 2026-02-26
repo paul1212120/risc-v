@@ -1,0 +1,7 @@
+Running: xsim.dir/RISC_V_TB_COMPLETE_behav/xsimk.exe -simmode gui -wdb RISC_V_TB_COMPLETE_behav.wdb -simrunnum 0 -socket 53282
+Design successfully loaded
+Design Loading Memory Usage: 28840 KB (Peak: 28840 KB)
+Design Loading CPU Usage: 780 ms
+Simulation completed
+Simulation Memory Usage: 29764 KB (Peak: 29764 KB)
+Simulation CPU Usage: 843 ms

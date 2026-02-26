@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "RISC_V_TB_COMPLETE_behav" "xil_defaultlib.RISC_V_TB_COMPLETE" "xil_defaultlib.glbl" -log "elaborate.log" 
